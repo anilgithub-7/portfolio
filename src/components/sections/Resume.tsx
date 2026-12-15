@@ -18,9 +18,9 @@ const Resume = () => {
         ],
       },
       {
-        title: "AI Engineer",
-        company: "Innovate Nepal Group",
-        period: "Jan 2024 - Jun 2026",
+        title: "Artificial Intelligence Engineer",
+        company: "Innovate Nepal Group (ING)",
+        period: "Dec 2023 - Jun 2026 · 2 yrs 7 mos",
         responsibilities: [
           "Built and deployed NLP models for sentiment analysis and named-entity recognition, integrated into Django applications",
           "Built an MCP server exposing internal tools to LLM agents, with tool calling orchestrated through LangChain",
@@ -29,19 +29,17 @@ const Resume = () => {
         ],
       },
       {
-        title: "Backend Developer",
+        title: "Web Developer",
         company: "Routine of Nepal Banda (RONB)",
-        period: "Nov 2021 - Dec 2022",
+        period: "May 2021 - Sep 2021 · 5 mos",
         responsibilities: [
-          "Built REST APIs for data exchange between services in a distributed environment",
-          "Integrated third-party APIs into web platforms and built the clients consuming them",
-          "Tuned SQL queries and data transport for throughput",
+          "Built and shipped the organisation's website, one of Nepal's higher-traffic community news platforms, and the server-side pieces behind it",
         ],
       },
       {
-        title: "Software Development Intern",
-        company: "NepaFlourish Technology",
-        period: "Dec 2020 - Mar 2021",
+        title: "Internship Trainee",
+        company: "Nepa-Flourish Technology Pvt. Ltd",
+        period: "Jun 2020 - Sep 2020 · 4 mos",
         responsibilities: [
           "Internal tools and web systems, with full-stack and IoT integration work",
         ],
