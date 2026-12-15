@@ -73,7 +73,7 @@ const Contact = () => {
               </a>
               
               <a 
-                href="https://github.com/in/anilgithub-7" 
+                href="https://github.com/anilgithub-7" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="flex items-center gap-3 text-foreground/80 hover:text-primary transition-colors"
@@ -81,7 +81,7 @@ const Contact = () => {
                 <div className="bg-background p-3 rounded-full">
                   <Github className="h-5 w-5 text-primary" />
                 </div>
-                <span>github.com/in/anilgithub-7</span>
+                <span>github.com/anilgithub-7</span>
               </a>
               
               <a 

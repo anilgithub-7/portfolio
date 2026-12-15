@@ -4,10 +4,11 @@ import { Check } from "lucide-react";
 const About = () => {
   const skills = {
     technical: [
-      "Python", "Django", "FastAPI", "WebSockets",
-      "Machine Learning", "NLP", "REST APIs",
-      "Git", "Docker", "PostgreSQL", "Redis",
-      "Hugging Face", "TensorFlow", "Reinforcement Learning"
+      "Python", "FastAPI", "Django", "SQLAlchemy",
+      "LLM agents & tool calling", "MCP", "RAG & hybrid retrieval",
+      "Agent safety & guardrails", "Quantisation (GGUF, GPTQ)",
+      "PostgreSQL", "Redis", "WebSockets", "gRPC",
+      "pytest", "Docker", "React", "TypeScript"
     ],
     soft: [
       "Problem Solving", "Teamwork", "Clear Communication",
@@ -27,18 +28,21 @@ const About = () => {
           <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
             <h3 className="text-2xl font-bold mb-4">Professional Summary</h3>
             <p className="mb-6 text-foreground/80 text-lg">
-              I'm an AI Engineer and Backend Developer with 1.5 years of experience building intelligent systems.
-              I specialize in developing scalable backend solutions enhanced with AI capabilities, including
-              natural language processing and machine learning models.
+              I'm an AI engineer building agent, retrieval and backend systems that
+              run on hardware that actually exists. Since 2020 I've worked across
+              backend development and, more recently, applied LLM engineering.
             </p>
             <p className="mb-6 text-foreground/80 text-lg">
-              My expertise spans the entire AI development lifecycle from data preprocessing to model deployment in production.
-              I'm passionate about creating robust applications that leverage cutting-edge AI technologies to solve
-              real-world problems efficiently.
+              The thread through my work is putting controls where a model cannot
+              argue with them: authorisation enforced in SQL rather than in a system
+              prompt, answers checked mechanically against the sources they cite, and
+              safety classifiers that fail closed rather than open.
             </p>
             <p className="text-foreground/80 text-lg">
-              Currently, I'm focused on developing real-time data processing systems with WebSockets and integrating NLP models
-              to enhance user experiences.
+              I care about the numbers being measured rather than estimated, and about
+              being able to name what is wrong with my own projects. Most of what I
+              build runs locally, on a laptop with no CUDA — which is a constraint
+              that tends to produce better engineering than a big GPU does.
             </p>
           </div>
 

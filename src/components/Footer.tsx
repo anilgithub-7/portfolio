@@ -29,7 +29,7 @@ const Footer = () => {
               <Mail className="h-5 w-5" />
             </a>
             <a
-              href="https://github.com/in/anilgithub-7"
+              href="https://github.com/anilgithub-7"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full bg-muted hover:bg-primary hover:text-primary-foreground transition-colors"

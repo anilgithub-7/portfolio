@@ -1,57 +1,60 @@
 
-import { Download, FileText, Building, GraduationCap, Briefcase } from "lucide-react";
+import { Download, Building, GraduationCap, Briefcase } from "lucide-react";
 
 const Resume = () => {
+  // Kept in step with Anil_Thapa_CV.pdf. If one changes, change both --
+  // a portfolio and a CV that disagree about dates read as dishonesty.
   const resumeData = {
     experience: [
       {
         title: "AI Engineer",
-        company: "ING Group",
-        period: "Jun 2023 - Present",
+        company: "Sarthi Technology",
+        period: "Oct 2026 - Present",
         responsibilities: [
-          "Developing and deploying NLP models for sentiment analysis and entity recognition",
-          "Building real-time data processing pipelines using WebSockets and Redis",
-          "Integrating machine learning models into Django applications for business intelligence",
-          "Collaborating with product teams to define AI features and requirements"
-        ]
+          "Building the AI layer of sarthiiai.com, an education platform carrying a learner from enrolment through to employment as one tracked progression",
+          "Generating personalised learning roadmaps and syllabi from a student's goals and prior background",
+          "Automated assessment across multiple-choice and coding exercises, with AI evaluation of submissions",
+          "Matching learners to live job openings from their final assessment score and completed track",
+        ],
       },
       {
-        title: "Backend Developer Intern",
-        company: "Routine of Nepal Banda",
-        period: "Jan 2023 - May 2023",
+        title: "AI Engineer",
+        company: "Innovate Nepal Group",
+        period: "Jan 2024 - Jun 2026",
         responsibilities: [
-          "Implemented RESTful APIs using Django REST Framework",
-          "Developed data processing modules for PostgreSQL databases",
-          "Assisted in creating CI/CD pipelines with Docker and Jenkins",
-          "Documented code and contributed to technical documentation"
-        ]
-      }
+          "Built and deployed NLP models for sentiment analysis and named-entity recognition, integrated into Django applications",
+          "Built an MCP server exposing internal tools to LLM agents, with tool calling orchestrated through LangChain",
+          "Built real-time data pipelines on WebSockets and Redis, and an AI assistant with conversation memory",
+          "Worked with data scientists on feature selection and evaluation for predictive models over large historical datasets",
+        ],
+      },
+      {
+        title: "Backend Developer",
+        company: "Routine of Nepal Banda (RONB)",
+        period: "Nov 2021 - Dec 2022",
+        responsibilities: [
+          "Built REST APIs for data exchange between services in a distributed environment",
+          "Integrated third-party APIs into web platforms and built the clients consuming them",
+          "Tuned SQL queries and data transport for throughput",
+        ],
+      },
+      {
+        title: "Software Development Intern",
+        company: "NepaFlourish Technology",
+        period: "Dec 2020 - Mar 2021",
+        responsibilities: [
+          "Internal tools and web systems, with full-stack and IoT integration work",
+        ],
+      },
     ],
     education: [
       {
-        degree: "BE Electronics Engineer",
-        institution: "Tribhuvan University",
-        period: "2019 - 2023",
-        details: "Focus on Artificial Intelligence and Machine Learning"
-      }
+        degree: "B.E. Electronics and Communication Engineering",
+        institution: "Kathford International College of Engineering, Lalitpur",
+        period: "Graduated Apr 2022",
+        details: "",
+      },
     ],
-    certifications: [
-      {
-        name: "Machine Learning Engineering",
-        issuer: "Coursera",
-        date: "Dec 2022"
-      },
-      {
-        name: "Deep Learning Specialization",
-        issuer: "Coursera",
-        date: "Mar 2023"
-      },
-      {
-        name: "Django for Web Development",
-        issuer: "Udemy",
-        date: "Aug 2022"
-      }
-    ]
   };
 
   return (
@@ -119,25 +122,6 @@ const Resume = () => {
                       <span>{edu.period}</span>
                     </div>
                     <p className="mt-2 text-foreground/80">{edu.details}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <div className="flex items-center gap-2 mb-4">
-                <FileText className="text-primary" size={24} />
-                <h3 className="text-2xl font-bold">Certifications</h3>
-              </div>
-              
-              <div className="space-y-3">
-                {resumeData.certifications.map((cert, index) => (
-                  <div key={index} className="bg-card p-3 rounded-lg shadow-sm border border-border">
-                    <h4 className="font-semibold">{cert.name}</h4>
-                    <div className="flex justify-between text-sm text-foreground/70">
-                      <span>{cert.issuer}</span>
-                      <span>{cert.date}</span>
-                    </div>
                   </div>
                 ))}
               </div>

@@ -18,14 +18,15 @@ const Hero = () => {
                 Anil Thapa
               </h1>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-foreground/80">
-                AI Engineer & Backend Developer
+                AI Engineer
               </h2>
             </div>
             
             <p className="text-base sm:text-lg md:text-xl text-foreground/70 max-w-2xl">
-              I build intelligent backend systems powered by AI and real-time
-              data. Specializing in Python, Django, and ML/NLP solutions that
-              solve complex problems.
+              I build agent and retrieval systems, and I put the controls where a
+              model cannot argue with them — authorisation in SQL rather than in a
+              prompt, answers checked against the sources they cite, guardrails
+              that fail closed.
             </p>
             
             <div className="flex flex-wrap gap-3 pt-4">
