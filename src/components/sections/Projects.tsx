@@ -14,7 +14,7 @@ const ALL_PROJECTS: ProjectProps[] = [
       "No tool the model can call takes a parameter meaning whose records. Which rows are readable is fixed from the session before the model runs, so a prompt injection has nothing to travel through. A test fails if any tool ever grows such a parameter.",
     tags: ["Agents", "Safety", "FastAPI"],
     metrics: [
-      { value: "155", label: "tests" },
+      { value: "195", label: "tests" },
       { value: "0 / 26", label: "false positives" },
       { value: "13 / 13", label: "harmful refused" },
     ],
